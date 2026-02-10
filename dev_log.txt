@@ -2,3 +2,5 @@ Refactored predictor class.
 
 Optimized image resizing.
 
+Added error handling for unsupported formats.
+
