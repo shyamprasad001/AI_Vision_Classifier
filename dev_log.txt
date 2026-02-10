@@ -1,2 +1,4 @@
 Refactored predictor class.
 
+Optimized image resizing.
+
