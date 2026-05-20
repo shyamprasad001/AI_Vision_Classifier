@@ -6,3 +6,5 @@ Added error handling for unsupported formats.
 
 Updated model loading mechanism.
 
+Implemented data augmentation.
+
