@@ -12,3 +12,5 @@ Added learning rate scheduler.
 
 Added model checkpointing.
 
+Updated validation metrics.
+
