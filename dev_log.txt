@@ -8,3 +8,5 @@ Updated model loading mechanism.
 
 Implemented data augmentation.
 
+Added learning rate scheduler.
+
