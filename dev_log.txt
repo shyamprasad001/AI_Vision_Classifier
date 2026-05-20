@@ -10,3 +10,5 @@ Implemented data augmentation.
 
 Added learning rate scheduler.
 
+Added model checkpointing.
+
