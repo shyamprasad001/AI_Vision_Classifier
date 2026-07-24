@@ -349,9 +349,9 @@ Computer Science Engineering Student
 
 AI & Machine Learning Enthusiast
 
-GitHub: https://github.com/yourusername
+GitHub: https://github.com/shyamprasad001
 
-LinkedIn: https://linkedin.com/in/yourprofile
+LinkedIn: https://linkedin.com/in/shyam-mantri
 
 ---
 
